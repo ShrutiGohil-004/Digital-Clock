@@ -1,0 +1,6 @@
+#.gitignore (Optional but Professional)
+
+```gitignore
+__pycache__/
+*.pyc
+.env
